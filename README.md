@@ -20,37 +20,33 @@ Computer Science graduate interested in building software, solving technical pro
 
 ### Programming Languages
 
-<p>   <img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&theme=light](https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs\&theme=light)" alt="Programming languages" /> </p>
-
-`C` · `C++` · `Java` · `Python` · `JavaScript` · `PHP` · `C#`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs" />
+</p>
 
 ### Web Development
 
-<p>   <img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&theme=light](https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular\&theme=light)" alt="Web development technologies" /> </p>
-
-`HTML` · `CSS` · `React` · `Node.js` · `Express.js` · `Angular`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular" />
+</p>
 
 ### Databases
 
-<p>   <img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=light](https://skillicons.dev/icons?i=mongodb,mysql,firebase\&theme=light)" alt="Database technologies" /> </p>
-
-`MongoDB` · `MySQL` · `Firebase`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+</p>
 
 ### Tools & Platforms
 
-<p>   <img src="[https://skillicons.dev/icons?i=git,github,vscode,unity&theme=light](https://skillicons.dev/icons?i=git,github,vscode,unity\&theme=light)" alt="Development tools" /> </p>
-
-`Git` · `GitHub` · `VS Code` · `Unity`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,unity" />
+</p>
 
 ### Cloud & DevOps
 
-<p>   <img src="[https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&theme=light](https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions\&theme=light)" alt="Cloud and DevOps technologies" /> </p>
-
-`Linux` · `Docker` · `AWS` · `Kubernetes` · `GitHub Actions`
-
-### Automation & AI
-
-`n8n` · `Google Gemini API` · `AI/ML Fundamentals`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions" />
+</p>
 
 ---
 
