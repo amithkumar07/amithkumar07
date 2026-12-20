@@ -19,7 +19,7 @@ Computer Science graduate interested in building software, solving technical pro
 
 ##  Technical Skills
 
-###  Programming Languages<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" />
+###  <p>Programming Languages</p><p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" />
 </p>
 
 ###  Web Development<p align="center"><img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6" />
