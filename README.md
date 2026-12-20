@@ -17,35 +17,37 @@ Computer Science graduate interested in building software, solving technical pro
 
 
 
+\## Technical Skills
 
-<h2>🛠️ Technical Skills</h2>
+\### Programming Languages
 
-<div align="left">
-  <div style="display:flex; align-items:center; margin-bottom:15px;">
-    <strong style="width:220px;">Programming Languages</strong>
-    <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" />
-  </div>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7](https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs\&perline=7)" />
+\</p>
 
-  <div style="display:flex; align-items:center; margin-bottom:15px;">
-    <strong style="width:220px;">Web Development</strong>
-    <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6" />
-  </div>
+\### Web Development
 
-  <div style="display:flex; align-items:center; margin-bottom:15px;">
-    <strong style="width:220px;">Databases</strong>
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3" />
-  </div>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6](https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular\&perline=6)" />
+\</p>
 
-  <div style="display:flex; align-items:center; margin-bottom:15px;">
-    <strong style="width:220px;">Tools & Platforms</strong>
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" />
-  </div>
+\### Databases
 
-  <div style="display:flex; align-items:center; margin-bottom:15px;">
-    <strong style="width:220px;">Cloud & DevOps</strong>
-    <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&perline=5" />
-  </div>
-</div>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3](https://skillicons.dev/icons?i=mongodb,mysql,firebase\&perline=3)" />
+\</p>
+
+\### Tools & Platforms
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4](https://skillicons.dev/icons?i=git,github,vscode,unity\&perline=4)" />
+\</p>
+
+\### Cloud & DevOps
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&perline=5](https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions\&perline=5)" />
+\</p>>>>>>>>>>>format these for readme.md of git hub profile
 
 
 
