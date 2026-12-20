@@ -50,13 +50,6 @@ I enjoy learning through practical projects and applying technology to solve rea
 
 ---
 
-## GitHub
-
-Explore my repositories, projects and development activity.
-
-**GitHub Profile:** [github.com/amithkumar07](https://github.com/amithkumar07)
-
----
 
 ## Contact
 
