@@ -17,38 +17,35 @@ Computer Science graduate interested in building software, solving technical pro
 
 
 
-# 🛠️ Technical Skills
 
-<p>
-  <b>Programming Languages</b>
-  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" align="middle"/>
-</p>
+<h2>🛠️ Technical Skills</h2>
 
-<p>
-  <b>Web Development</b>
-  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6" align="middle"/>
-</p>
+<div align="left">
+  <div style="display:flex; align-items:center; margin-bottom:15px;">
+    <strong style="width:220px;">Programming Languages</strong>
+    <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" />
+  </div>
 
-<p>
-  <b>Databases</b>
-  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3" align="middle"/>
-</p>
+  <div style="display:flex; align-items:center; margin-bottom:15px;">
+    <strong style="width:220px;">Web Development</strong>
+    <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6" />
+  </div>
 
-<p>
-  <b>Tools & Platforms</b>
-  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" align="middle"/>
-</p>
+  <div style="display:flex; align-items:center; margin-bottom:15px;">
+    <strong style="width:220px;">Databases</strong>
+    <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3" />
+  </div>
 
-<p>
-  <b>Cloud & DevOps</b>
-  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-  <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&perline=5" align="middle"/>
-</p>
+  <div style="display:flex; align-items:center; margin-bottom:15px;">
+    <strong style="width:220px;">Tools & Platforms</strong>
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" />
+  </div>
 
+  <div style="display:flex; align-items:center; margin-bottom:15px;">
+    <strong style="width:220px;">Cloud & DevOps</strong>
+    <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&perline=5" />
+  </div>
+</div>
 
 
 
