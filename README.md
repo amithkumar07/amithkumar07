@@ -16,41 +16,37 @@ Computer Science graduate interested in building software, solving technical pro
 
 ---
 
-## Technical Skills
 
-### Programming Languages
+## 🛠️ Technical Skills
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs" />
+### 💻 Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" />
 </p>
 
-### Web Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular" />
+### 🌐 Web Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6" />
 </p>
 
-### Databases
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+### 🗄️ Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3" />
 </p>
 
-### Tools & Platforms
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,unity" />
+### 🔧 Tools & Platforms
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" />
 </p>
 
-### Cloud & DevOps
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions" />
+### ☁️ Cloud & DevOps
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&perline=5" />
 </p>
 
 ---
 
-## Selected Projects
+## Projects
 
 | Project                    | Overview                                                       | Technology         |
 | -------------------------- | -------------------------------------------------------------- | ------------------ |
@@ -62,18 +58,8 @@ Computer Science graduate interested in building software, solving technical pro
 
 ---
 
-## Achievements & Activities
 
-- **Second Prize — Coding Competition**, Exploria 2026, The Cochin College.
-- Presented the review paper *ML-Based Predictive Resource Scheduling for Operating Systems* at ICISML 2026, St. Paul's College.
 
----
-
-## GitHub
-
-[github.com/amithkumar07](https://github.com/amithkumar07)
-
----
 
 ## Contact
 
