@@ -39,11 +39,6 @@ Computer Science graduate interested in building software, solving technical pro
   <img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" />
 </p>
 
-###  Cloud & DevOps
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes&perline=5" />
-</p>
-
 
 
 ---
