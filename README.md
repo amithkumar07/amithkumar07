@@ -1,4 +1,4 @@
- Amith Kumar
+ <h1>Amith Kumar</h1>
 
 **Software Developer | IT Support Professional | Aspiring DevOps Engineer**
 
@@ -17,7 +17,7 @@ Computer Science graduate interested in building software, solving technical pro
 
 
 #  Technical Skills
---
+
 ##  Programming Languages<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" />
 </p>
 
