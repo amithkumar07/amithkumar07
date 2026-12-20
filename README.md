@@ -15,7 +15,6 @@ Computer Science graduate interested in building software, solving technical pro
 
 ---
 
-# 🛠️ Technical Skills
 
 # 🛠️ Technical Skills
 
@@ -51,6 +50,7 @@ Computer Science graduate interested in building software, solving technical pro
     </td>
   </tr>
 </table>
+
 
 ---
 
