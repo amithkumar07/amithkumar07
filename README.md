@@ -16,40 +16,41 @@ Computer Science graduate interested in building software, solving technical pro
 ---
 
 
-# 🛠️ Technical Skills
+<h2>🛠️ Technical Skills</h2>
 
-<table>
+<table border="0" frame="void" rules="none">
   <tr>
-    <td width="30%" valign="middle"><b>Programming Languages</b></td>
-    <td align="center" valign="middle">
+    <td width="30%" align="left" valign="middle"><b>Programming Languages</b></td>
+    <td width="70%" align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" />
     </td>
   </tr>
   <tr>
-    <td valign="middle"><b>Web Development</b></td>
+    <td align="left" valign="middle"><b>Web Development</b></td>
     <td align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6" />
     </td>
   </tr>
   <tr>
-    <td valign="middle"><b>Databases</b></td>
+    <td align="left" valign="middle"><b>Databases</b></td>
     <td align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3" />
     </td>
   </tr>
   <tr>
-    <td valign="middle"><b>Tools & Platforms</b></td>
+    <td align="left" valign="middle"><b>Tools & Platforms</b></td>
     <td align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" />
     </td>
   </tr>
   <tr>
-    <td valign="middle"><b>Cloud & DevOps</b></td>
+    <td align="left" valign="middle"><b>Cloud & DevOps</b></td>
     <td align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&perline=5" />
     </td>
   </tr>
 </table>
+
 
 
 ---
