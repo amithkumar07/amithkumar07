@@ -31,7 +31,7 @@ Computer Science graduate interested in building software, solving technical pro
 
 ###  Databases
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase&perline=3" />
 </p>
 
 ###  Tools & Platforms
