@@ -17,37 +17,37 @@ Computer Science graduate interested in building software, solving technical pro
 
 
 
-\## Technical Skills
+## Technical Skills
 
-\### Programming Languages
+### Programming Languages
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7](https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs\&perline=7)" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7](https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs\&perline=7)" />
+</p>
 
-\### Web Development
+### Web Development
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6](https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular\&perline=6)" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6](https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular\&perline=6)" />
+</p>
 
-\### Databases
+### Databases
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3](https://skillicons.dev/icons?i=mongodb,mysql,firebase\&perline=3)" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3](https://skillicons.dev/icons?i=mongodb,mysql,firebase\&perline=3)" />
+</p>
 
-\### Tools & Platforms
+### Tools & Platforms
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4](https://skillicons.dev/icons?i=git,github,vscode,unity\&perline=4)" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4](https://skillicons.dev/icons?i=git,github,vscode,unity\&perline=4)" />
+</p>
 
-\### Cloud & DevOps
+### Cloud & DevOps
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&perline=5](https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions\&perline=5)" />
-\</p>>>>>>>>>>>format these for readme.md of git hub profile
+<p align="center">
+&#x20; <img src="[https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&perline=5](https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions\&perline=5)" />
+</p>>>>>>>>>>>format these for readme.md of git hub profile
 
 
 
