@@ -9,7 +9,6 @@ Computer Science graduate interested in building software, solving technical pro
 ## About
 
 - **Education:** B.Sc. Computer Science — St. Paul's College, Kalamassery
-- **Current Role:** POS Support Executive (L1) — Lulu Group India
 - **Interests:** Software Development, Web Technologies, Automation and Cloud Computing
 - **Currently Learning:** Linux, Docker, AWS, Kubernetes and CI/CD
 - **Long-term Focus:** Software Engineering and DevOps
