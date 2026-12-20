@@ -1,10 +1,103 @@
-<h1 align="center">Hi , I'm Amith Kumar</h1>
-<h3 align="center">A passionate frontend developer</h3>
+# 👋 Hi, I'm Amith Kumar
 
--  How to reach me **amithk0711@gmail.com**
+### 💻 Software Developer | IT Support Professional | Aspiring DevOps Engineer
 
-<p align="left">
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Graduate;Building+Web+Applications;Exploring+Cloud+%26+DevOps;Learning+by+Building+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Graduate;Building+Web+Applications;Exploring+Cloud+%26+DevOps;Learning+by+Building+Projects)" />
+\</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+\<p align="center">
+&#x20; \<a href="mailto\:amithk0711\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge\&logo=gmail)" />
+&#x20; \</a>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&style=for-the-badge\&color=blue)" />
+\</p>
+
+---
+
+## 🚀 About Me
+
+- 🎓 B.Sc. Computer Science graduate from St. Paul's College, Kalamassery.
+- 💼 Working as a **POS Support Executive (L1)** at Lulu Group India.
+- 💻 Interested in Software Development, Web Technologies and Automation.
+- ☁️ Currently exploring **DevOps, Cloud Computing, Linux, Docker and CI/CD**.
+- 🤖 Interested in Artificial Intelligence, Machine Learning and model development.
+- 🛠️ I enjoy building practical projects and solving real-world technical problems.
+- 🎯 Goal: Grow into a Software / Cloud / DevOps Engineering role.
+
+---
+
+## 🧰 Languages & Technologies
+
+### Programming Languages
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs](https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs)" />
+\</p>
+
+### Web Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular](https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular)" />
+\</p>
+
+### Databases & Backend
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase](https://skillicons.dev/icons?i=mongodb,mysql,firebase)" />
+\</p>
+
+### Tools & Platforms
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,unity,linux,docker,aws](https://skillicons.dev/icons?i=git,github,vscode,unity,linux,docker,aws)" />
+\</p>
+
+### Currently Exploring
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,githubactions](https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,githubactions)" />
+\</p>
+
+---
+
+## 🔥 Featured Projects
+
+| Project                    | Description                                                           | Technologies       |
+| -------------------------- | --------------------------------------------------------------------- | ------------------ |
+| **ExamDuty App**           | Examination duty management application.                              | MERN, MongoDB      |
+| **InternX**                | Internship-related web application.                                   | PHP, MySQL         |
+| **Student Enquiry System** | Automated student enquiry management and Excel-based data processing. | n8n, Automation    |
+| **WhatsApp Gemini Bot**    | AI-powered WhatsApp bot integration.                                  | Python, Gemini API |
+| **2D Unity Game**          | 2D game development using Unity's Input System.                       | C#, Unity          |
+
+---
+
+## 🏆 Achievements
+
+- 🥈 **2nd Prize – Coding Competition**, Exploria 2026, The Cochin College.
+- 📄 Presented a review paper: *ML-Based Predictive Resource Scheduling for Operating Systems* at ICISML 2026, St. Paul's College.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🐍 Contribution Activity
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" /> \</p>
+
+---
+
+## 📫 Connect With Me
+
+\<p align="left">   \<a href="mailto\:amithk0711\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">   \<i>"Building, breaking, learning and improving — one project at a time."\</i> \</p>
