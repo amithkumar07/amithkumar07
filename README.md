@@ -15,23 +15,40 @@ Computer Science graduate interested in building software, solving technical pro
 
 ---
 
+# 🛠️ Technical Skills
 
-#  Technical Skills
-
-##  Programming Languages<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" />
-</p>
-
-##  Web Development<p align="center"><img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6" />
-</p>
-
-## Databases<p align="center"><img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3" />
-</p>
-
-##  Tools & Platforms<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" />
-</p>
-
-##  Cloud & DevOps<p align="center"><img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&perline=5" />
-</p>
+<table>
+  <tr>
+    <td width="30%"><b>Programming Languages</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web Development</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools & Platforms</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud & DevOps</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&perline=5" />
+    </td>
+  </tr>
+</table>
 
 ---
 
