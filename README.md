@@ -20,31 +20,31 @@ Computer Science graduate interested in building software, solving technical pro
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&theme=light](https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs\&theme=light)" alt="Programming languages" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&theme=light](https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs\&theme=light)" alt="Programming languages" /> </p>
 
 `C` · `C++` · `Java` · `Python` · `JavaScript` · `PHP` · `C#`
 
 ### Web Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&theme=light](https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular\&theme=light)" alt="Web development technologies" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&theme=light](https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular\&theme=light)" alt="Web development technologies" /> </p>
 
 `HTML` · `CSS` · `React` · `Node.js` · `Express.js` · `Angular`
 
 ### Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=light](https://skillicons.dev/icons?i=mongodb,mysql,firebase\&theme=light)" alt="Database technologies" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=light](https://skillicons.dev/icons?i=mongodb,mysql,firebase\&theme=light)" alt="Database technologies" /> </p>
 
 `MongoDB` · `MySQL` · `Firebase`
 
 ### Tools & Platforms
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,unity&theme=light](https://skillicons.dev/icons?i=git,github,vscode,unity\&theme=light)" alt="Development tools" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=git,github,vscode,unity&theme=light](https://skillicons.dev/icons?i=git,github,vscode,unity\&theme=light)" alt="Development tools" /> </p>
 
 `Git` · `GitHub` · `VS Code` · `Unity`
 
 ### Cloud & DevOps
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&theme=light](https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions\&theme=light)" alt="Cloud and DevOps technologies" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&theme=light](https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions\&theme=light)" alt="Cloud and DevOps technologies" /> </p>
 
 `Linux` · `Docker` · `AWS` · `Kubernetes` · `GitHub Actions`
 
@@ -87,6 +87,6 @@ Computer Science graduate interested in building software, solving technical pro
 
 ---
 
-\<p align="center">
-&#x20; \<sub>BUILD • LEARN • EXPLORE • IMPROVE\</sub>
-\</p>
+<p align="center">
+&#x20; <sub>BUILD • LEARN • EXPLORE • IMPROVE</sub>
+</p>
