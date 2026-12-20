@@ -1,4 +1,4 @@
-# Amith Kumar
+ Amith Kumar
 
 **Software Developer | IT Support Professional | Aspiring DevOps Engineer**
 
@@ -6,7 +6,7 @@ Computer Science graduate interested in building software, solving technical pro
 
 ---
 
-## About
+# About
 
 - **Education:** B.Sc. Computer Science — St. Paul's College, Kalamassery
 - **Interests:** Software Development, Web Technologies, Automation and Cloud Computing
@@ -16,15 +16,15 @@ Computer Science graduate interested in building software, solving technical pro
 ---
 
 
-##  Technical Skills
-
+#  Technical Skills
+--
 ##  Programming Languages<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,cs&perline=7" />
 </p>
 
 ##  Web Development<p align="center"><img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,angular&perline=6" />
 </p>
 
-### Databases<p align="center"><img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3" />
+## Databases<p align="center"><img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=3" />
 </p>
 
 ##  Tools & Platforms<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,unity&perline=4" />
@@ -35,7 +35,7 @@ Computer Science graduate interested in building software, solving technical pro
 
 ---
 
-## Projects
+# Projects
 
 | Project                    | Overview                                                       | Technology         |
 | -------------------------- | -------------------------------------------------------------- | ------------------ |
@@ -50,7 +50,7 @@ Computer Science graduate interested in building software, solving technical pro
 
 
 
-## Contact
+# Contact
 
 **Email:** [amithk0711@gmail.com](mailto\:amithk0711@gmail.com)
 
